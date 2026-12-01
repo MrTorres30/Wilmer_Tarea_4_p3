@@ -1,7 +1,7 @@
-using Microsoft.AspNetCore.Mvc.RazorPages;
-using Tarea3_p3.Models;
+﻿using Microsoft.AspNetCore.Mvc.RazorPages;
+using Tarea4_p3.Models;
 
-namespace Tarea3_p3.Pages;
+namespace Tarea4_p3.Pages;
 
 public class IndexModel : PageModel
 {
