@@ -1,8 +1,8 @@
-using System.Runtime.CompilerServices;
-using Tarea3_p3;
-using Tarea3_p3.Models;
+﻿using System.Runtime.CompilerServices;
+using Tarea4_p3;
+using Tarea4_p3.Models;
 
-namespace Tarea3_p3.Services
+namespace Tarea4_p3.Services
 {
     public interface IEstudianteService
     {
