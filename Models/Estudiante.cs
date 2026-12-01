@@ -1,4 +1,4 @@
-namespace Tarea3_p3.Models;
+namespace Tarea4_p3.Models;
 
 public class Estudiante
 {
