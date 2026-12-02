@@ -1,4 +1,4 @@
-﻿using Tarea4_p3;
+using Tarea4_p3;
 using Tarea4_p3.Models;
 
 namespace Tarea4_p3.Services
@@ -7,7 +7,7 @@ namespace Tarea4_p3.Services
     {
         private readonly List<Estudiante> _estudiantes = new()
         {
-            new Estudiante { Id = 1, Matricula = "2024-0121" , Nombre = "Carlos Ventura", Carrera = "CiberSeguridad" ,
+            new Estudiante { Id = 1, Matricula = "2024-0121" , Nombre = "Carlos Ventura", Carrera = "Ciberseguridad" ,
              Calificacion = 91, FechaRegistro = DateTime.Now.AddDays(-10) },
             new Estudiante { Id = 2, Matricula = "2024-0456", Nombre = "María Santos", Carrera = "Ciberseguridad",
              Calificacion = 88, FechaRegistro = DateTime.Now.AddDays(-8) },

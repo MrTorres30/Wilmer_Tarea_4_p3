@@ -13,7 +13,7 @@
         <p class="text-secondary mb-0">Gestión completa de estudiantes y calificaciones (CRUD Funcional)</p>
     </div>
     <div class="col-md-4 text-md-end mt-3 mt-md-0">
-        <button class="btn btn-primary btn-lg shadow-sm" onclick="abrirModalCrear()">
+        <button id="btnNuevo" class="btn btn-primary btn-lg shadow-sm" onclick="abrirModalCrear()">
             <i class="bi bi-person-plus-fill me-2"></i>Nuevo Estudiante
         </button>
     </div>
@@ -175,8 +175,8 @@
                 </div>
             </div>
             <div class="modal-footer bg-light">
-                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancelar</button>
-                <button type="button" class="btn btn-primary px-4" onclick="guardarEstudiante()">Guardar</button>
+                <button type="button" id="btnCancelar" class="btn btn-secondary" data-bs-dismiss="modal">Cancelar</button>
+                <button type="button" id="btnGuardar" class="btn btn-primary px-4" onclick="guardarEstudiante()">Guardar</button>
             </div>
         </div>
     </div>
@@ -210,7 +210,7 @@
                 : `<span class="badge bg-danger-subtle text-danger border border-danger-subtle"><i class="bi bi-x-circle me-1"></i>Reprobado</span>`;
 
             tbody.innerHTML += `
-                <tr>
+                <tr id="fila-${e.id}" data-matricula="${e.matricula}">
                     <td class="fw-semibold text-primary">${e.matricula}</td>
                     <td>${e.nombre}</td>
                     <td><span class="badge bg-secondary">${e.carrera}</span></td>
@@ -218,10 +218,10 @@
                     <td>${estadoBadge}</td>
                     <td class="text-muted small">${new Date(e.fechaRegistro).toLocaleDateString()}</td>
                     <td class="text-center">
-                        <button class="btn btn-sm btn-outline-warning me-1" onclick="abrirModalEditar(${e.id})" title="Editar">
+                        <button id="btnEditar-${e.id}" class="btn btn-sm btn-outline-warning me-1 btn-editar" onclick="abrirModalEditar(${e.id})" title="Editar">
                             <i class="bi bi-pencil-square"></i>
                         </button>
-                        <button class="btn btn-sm btn-outline-danger" onclick="eliminarEstudiante(${e.id})" title="Eliminar">
+                        <button id="btnEliminar-${e.id}" class="btn btn-sm btn-outline-danger btn-eliminar" onclick="eliminarEstudiante(${e.id})" title="Eliminar">
                             <i class="bi bi-trash-fill"></i>
                         </button>
                     </td>
