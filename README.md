@@ -19,8 +19,8 @@ Tests/Tarea4_p3.SeleniumTests/Reports/ReporteSelenium.html (incluye capturas)
 
 ## Historias de usuario (Jira)
 
-(enlace pendiente)
+https://marcosmg0914.atlassian.net/jira/software/projects/T4S/boards/35?filter=&groupBy=none
 
 ## Video
 
-(enlace pendiente)
+[(enlace pendiente)](https://youtu.be/bPAnLVQTaeA)
