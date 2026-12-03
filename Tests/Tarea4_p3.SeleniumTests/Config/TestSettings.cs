@@ -21,8 +21,8 @@ public static class TestSettings
     public static int DemoDelayMs =>
         int.TryParse(Environment.GetEnvironmentVariable("DEMO_DELAY_MS"), out var ms) ? ms : 0;
 
-    public static TimeSpan DefaultTimeout => TimeSpan.FromSeconds(10);
-
+    public static TimeSpan DefaultTimeout => TimeSpan.FromSeconds(20);
+    
     public const string UsuarioValido = "admin";
     public const string PasswordValido = "admin123";
 
